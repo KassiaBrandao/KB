@@ -1,0 +1,37 @@
+<svg width="70" height="70" viewBox="0 0 70 70" xmlns="http://www.w3.org/2000/svg">
+  <!-- Borda circular dashed -->
+  <circle cx="35" cy="35" r="33" fill="none" stroke="white" stroke-width="2" stroke-dasharray="4,4"/>
+  
+  <!-- Background escuro -->
+  <circle cx="35" cy="35" r="30" fill="rgba(0,0,0,0.8)"/>
+  
+  <!-- Letra K -->
+  <path d="M20 15 L20 55 M20 35 L30 25 M20 35 L30 45" 
+        stroke="#ff0000" stroke-width="3" fill="none" 
+        stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Letra B -->
+  <path d="M40 15 L40 55 M40 15 L50 15 Q55 15 55 20 L55 30 Q55 35 50 35 L40 35 M40 35 L50 35 Q55 35 55 40 L55 50 Q55 55 50 55 L40 55" 
+        stroke="#ff0000" stroke-width="3" fill="none" 
+        stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Árvore no centro -->
+  <g transform="translate(35, 35)">
+    <!-- Tronco -->
+    <rect x="-1" y="2" width="2" height="6" fill="#8b4513"/>
+    <!-- Copa da árvore -->
+    <circle cx="0" cy="-2" r="4" fill="#f5f5dc"/>
+    <circle cx="-2" cy="-4" r="3" fill="#f5f5dc"/>
+    <circle cx="2" cy="-4" r="3" fill="#f5f5dc"/>
+    <circle cx="0" cy="-6" r="2" fill="#f5f5dc"/>
+  </g>
+  
+  <!-- Efeito de textura/grain -->
+  <defs>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+    </filter>
+  </defs>
+  <rect width="70" height="70" filter="url(#noise)" opacity="0.1"/>
+</svg> 

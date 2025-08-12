@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "SaintRegus";
+  src: url("../../../assets/font/fonts/fonnts.com-SaintRegus-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+.barriecito-regular {
+    position: relative;
+    font-family: "SaintRegus", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 100px;
+    display: inline-block;
+    white-space: nowrap;
+    color: #d4d9b0;
+    z-index: 1;
+  }
+  
+  .barriecito-regular::before {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+  
+    font-family: inherit;
+    font-weight: inherit;
+    font-style: inherit;
+    font-size: inherit;
+  
+    color: black;
+    
+    /* Contorno mais suave e arredondado */
+    -webkit-text-stroke: 40px black;
+    filter: blur(0px); /* suaviza as bordas */
+  }
+  
+  

@@ -1,1 +1,1 @@
-export { default } from './Home'; 
+import './index.tsx'; 
